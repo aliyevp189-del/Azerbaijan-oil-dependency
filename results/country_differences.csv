@@ -1,0 +1,41 @@
+outcome,minus,sample,spec,n,estimate,low,high,p,p_holm
+gdp_growth,KAZ,2001-2025,baseline,25,1.478,-0.9922,3.9481,0.2277,0.6832
+gdp_growth,KAZ,2001-2025,with world growth,25,1.2696,-0.7808,3.3201,0.2119,0.6356
+gdp_growth,NOR,2001-2025,baseline,25,2.2474,-0.5654,5.0602,0.1117,0.4468
+gdp_growth,NOR,2001-2025,with world growth,25,1.9055,-0.5088,4.3198,0.1156,0.4624
+gdp_growth,KAZ,2008-2025,baseline,18,0.0125,-1.0744,1.0993,0.9808,1.0
+gdp_growth,KAZ,2008-2025,with world growth,18,0.2592,-1.0327,1.5511,0.6735,0.7046
+gdp_growth,NOR,2008-2025,baseline,18,0.3562,-0.7985,1.5109,0.5208,1.0
+gdp_growth,NOR,2008-2025,with world growth,18,0.5304,-0.652,1.7128,0.3523,0.7046
+nonoil_growth_cmp,KAZ,2001-2025,baseline,25,0.4206,-0.5422,1.3834,0.3748,0.3748
+nonoil_growth_cmp,KAZ,2001-2025,with world growth,25,0.8298,-0.2706,1.9301,0.1318,0.1318
+nonoil_growth_cmp,NOR,2001-2025,baseline,25,1.1096,0.2285,1.9907,0.0159,0.0637
+nonoil_growth_cmp,NOR,2001-2025,with world growth,25,1.3413,0.373,2.3097,0.0089,0.0358
+nonoil_growth_cmp,KAZ,2008-2025,baseline,18,0.9709,0.0552,1.8866,0.0391,0.0914
+nonoil_growth_cmp,KAZ,2008-2025,with world growth,18,1.2196,-0.0023,2.4414,0.0504,0.1007
+nonoil_growth_cmp,NOR,2008-2025,baseline,18,1.1849,0.1279,2.242,0.0305,0.0914
+nonoil_growth_cmp,NOR,2008-2025,with world growth,18,1.3283,0.1553,2.5013,0.0292,0.0877
+d_gov_revenue,KAZ,2001-2025,baseline,25,0.0811,-1.3307,1.4928,0.9063,1.0
+d_gov_revenue,KAZ,2001-2025,with world growth,25,-0.1456,-2.3212,2.03,0.8906,1.0
+d_gov_revenue,NOR,2001-2025,baseline,25,0.6015,-0.9974,2.2004,0.4436,1.0
+d_gov_revenue,NOR,2001-2025,with world growth,25,0.5878,-1.6772,2.8528,0.5951,1.0
+d_gov_revenue,KAZ,2008-2025,baseline,18,0.068,-1.8444,1.9804,0.9406,1.0
+d_gov_revenue,KAZ,2008-2025,with world growth,18,-0.0545,-2.6501,2.5412,0.9647,1.0
+d_gov_revenue,NOR,2008-2025,baseline,18,0.4616,-1.5261,2.4492,0.6278,1.0
+d_gov_revenue,NOR,2008-2025,with world growth,18,0.541,-2.0076,3.0895,0.6559,1.0
+d_exports,KAZ,2001-2025,baseline,25,4.3954,0.0874,8.7034,0.0459,0.0918
+d_exports,KAZ,2001-2025,with world growth,25,3.1172,-0.7195,6.9538,0.1059,0.2118
+d_exports,NOR,2001-2025,baseline,25,7.3015,3.0745,11.5285,0.0017,0.005
+d_exports,NOR,2001-2025,with world growth,25,6.5878,2.5164,10.6592,0.0029,0.0088
+d_exports,KAZ,2008-2025,baseline,18,1.9291,-2.0889,5.9471,0.3224,0.3224
+d_exports,KAZ,2008-2025,with world growth,18,1.3988,-2.095,4.8925,0.405,0.405
+d_exports,NOR,2008-2025,baseline,18,4.3368,2.326,6.3476,0.0003,0.0014
+d_exports,NOR,2008-2025,with world growth,18,4.4505,2.4767,6.4244,0.0003,0.0011
+inflation,KAZ,2001-2025,baseline,25,0.6442,-0.0352,1.3236,0.062,0.248
+inflation,KAZ,2001-2025,with world growth,25,0.6244,-0.1593,1.4082,0.1124,0.4497
+inflation,NOR,2001-2025,baseline,25,0.7633,-0.4321,1.9587,0.199,0.3981
+inflation,NOR,2001-2025,with world growth,25,0.8015,-0.6055,2.2085,0.2494,0.6731
+inflation,KAZ,2008-2025,baseline,18,0.4469,-0.1479,1.0417,0.1301,0.3904
+inflation,KAZ,2008-2025,with world growth,18,0.5657,-0.3887,1.5201,0.2244,0.6731
+inflation,NOR,2008-2025,baseline,18,0.5656,-0.8968,2.028,0.4227,0.4227
+inflation,NOR,2008-2025,with world growth,18,0.805,-1.1019,2.712,0.3806,0.6731

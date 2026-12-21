@@ -1,0 +1,6 @@
+spending_measure,sample,n,total,remaining,remaining_low,remaining_high,through_spending,through_low,through_high
+CPI-deflated spending,2001-2025,25,1.8837,1.1828,-0.0205,1.8338,0.7009,-0.1099,1.5653
+CPI-deflated spending,2008-2025,18,1.7784,1.3516,0.53,2.1446,0.4269,-0.6374,1.2222
+nominal spending,2001-2025,25,1.8837,1.265,-0.175,1.9265,0.6187,-0.1127,1.4239
+nominal spending,2008-2025,18,1.7784,1.2614,0.341,2.5426,0.517,-0.9696,1.0354
+Oil Fund transfer (from 2011),2011-2025,15,1.6205,1.6119,0.7479,2.8961,0.0086,-1.229,0.4345

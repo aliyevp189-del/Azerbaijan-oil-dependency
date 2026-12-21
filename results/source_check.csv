@@ -1,0 +1,11 @@
+country,series,compared_with,n,largest_gap,year,years_over_1pp
+AZE,gdp_growth,gdp_growth_imf,25,1.673,2011,2005 2011
+AZE,gdp_growth,gdp_growth_national,25,1.673,2011,2002 2005 2011
+AZE,inflation,inflation_imf,25,7.5746,2001,2001
+AZE,nonoil_growth,nonoil_growth_imf,25,0.0195,2024,
+AZE,fuel_export_share,fuel_share_official,25,0.5757,2015,
+KAZ,gdp_growth,gdp_growth_imf,25,0.2,2012,
+KAZ,inflation,inflation_imf,25,0.2987,2010,
+NOR,gdp_growth,gdp_growth_imf,25,0.0275,2025,
+NOR,gdp_growth,gdp_growth_national,25,0.8147,2025,
+NOR,inflation,inflation_imf,25,0.0,2005,

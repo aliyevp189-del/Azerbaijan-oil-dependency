@@ -1,0 +1,15 @@
+check,sample,n,estimate,low,high,p
+exports on nominal Brent,2001-2025,25,13.1565,9.8083,16.5046,0.0
+inflation without 2016-2017,2001-2025,23,1.3182,0.1857,2.4506,0.0247
+inflation with lagged inflation,2001-2025,25,0.5334,-0.986,2.0527,0.4734
+non-oil growth with lagged growth,2001-2025,24,1.3042,0.5998,2.0086,0.001
+non-oil growth with 2015-2016 devaluation dummy,2001-2025,25,1.5222,0.5656,2.4788,0.0033
+exports on nominal Brent,2008-2025,18,10.7291,8.3242,13.134,0.0
+inflation without 2016-2017,2008-2025,16,1.3385,-0.4218,3.0988,0.1244
+inflation with lagged inflation,2008-2025,18,0.3849,-1.7635,2.5332,0.7066
+non-oil growth with lagged growth,2008-2025,18,1.5199,0.919,2.1209,0.0001
+non-oil growth with 2015-2016 devaluation dummy,2008-2025,18,1.4832,0.3499,2.6165,0.014
+non-tradable minus tradable growth,2006-2025,20,1.8836,0.6671,3.1001,0.0045
+non-tradable minus tradable growth,2008-2025,18,1.6301,0.4129,2.8473,0.0121
+"non-oil fiscal balance, trend per year (pp of non-oil GDP)",2009-2025,17,1.2426,0.769,1.7163,0.0001
+"non-oil fiscal balance, trend per year (pp of non-oil GDP)",2010-2025,16,1.0713,0.2997,1.8429,0.01
