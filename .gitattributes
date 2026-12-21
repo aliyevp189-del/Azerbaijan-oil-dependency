@@ -1,0 +1,2 @@
+# Never convert line endings: raw data files must keep matching their checksums.
+* -text

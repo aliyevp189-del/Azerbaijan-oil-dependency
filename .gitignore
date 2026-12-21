@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Superseded first drafts, kept locally only
+archive/
+
+# Secrets and local settings
+.env
+.env.*
+*.key
+*.pem
+.vscode/
+.idea/
+
+# Temporary and system files
+*.tmp
+*.log
+~$*
+Thumbs.db
+desktop.ini
+.DS_Store
